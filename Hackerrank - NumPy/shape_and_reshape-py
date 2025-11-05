@@ -1,0 +1,15 @@
+import numpy
+
+def shape(arr):
+    np_array = numpy.array(arr, int)
+    np_array.shape = (3,3)
+    
+    return np_array
+    
+
+
+
+
+if __name__ == "__main__":
+    nums = input()
+    print(shape(nums.split(" ")))
